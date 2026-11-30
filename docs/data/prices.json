@@ -167,6 +167,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-11-30",
+   "value": 55.3554,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "USD/TRY": [
@@ -337,6 +344,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-11-30",
+   "value": 50.812,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "tungsten": [
@@ -467,6 +481,13 @@
    "unit": "USD/ton",
    "source": "https://www.facebook.com/znbctoday/posts/copper-prices-fall-nearly-eight-percentby-ellen-hambuba-copper-prices-declined-b/1504910071740953",
    "note": "20 Kasım itibarıyla kobalt metal fiyatı."
+  },
+  {
+   "date": "2026-11-24",
+   "value": 33080,
+   "unit": "USD/ton",
+   "source": "https://metalradar.com/price/cobalt/lme/cash/bid",
+   "note": "LME Cobalt Cash (Bid) fiyatı."
   },
   {
    "date": "2026-11-27",
