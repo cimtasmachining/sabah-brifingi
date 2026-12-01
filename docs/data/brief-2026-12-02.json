@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-02",
+ "generated": "2026-12-02 01:42",
+ "items": [
+  {
+   "score": 9,
+   "category": "tedarik",
+   "title": "ABD'den Çin Menşeli Tungsten İçin Yeni Kısıtlamalar",
+   "summary": "1 Ocak 2027 itibarıyla DFARS 252.225-7052 düzenlemesi, ABD savunma sanayii yüklenicilerinin Çin, Rusya, İran veya Kuzey Kore menşeli tungsten kullanmasını yasaklıyor.",
+   "why": "Havacılık tedarik zincirinde bu kısıtlamalar, global üreticilerin hammadde kaynaklarını değiştirmesine ve maliyetlerin artmasına neden olacaktır; tedarikçilerinizin menşe sertifikalarını kontrol etmelisiniz.",
+   "url": "https://tungsteneagle.com/investors",
+   "source_title": "Investors – Tungsten Eagle",
+   "date": "Thu, 26 Nov 2026"
+  },
+  {
+   "score": 8,
+   "category": "hammadde",
+   "title": "PCB Sektöründe Tungsten Karbür Matkap Krizi",
+   "summary": "Yapay zeka altyapısı ve artan katman sayıları nedeniyle tungsten karbür matkap uçlarına olan talep patlamış, 2025 sonundan 2026 3. çeyreğine kadar fiyatlar %50'den fazla artmıştır.",
+   "why": "Tungsten bazlı sarf malzemelerindeki bu küresel talep artışı, havacılık imalatında kullanılan karbür matkapların tedarik sürelerini ve maliyetlerini doğrudan etkileyebilir; stok seviyelerinizi gözden geçirin.",
+   "url": "https://www.datamintelligence.com/blogs/pcb-supply-chain-disruption-copper-clad-laminate-price-increase",
+   "source_title": "PCB Supply Chain Crisis: Material Costs and Lead Times | DataM Intelligence",
+   "date": "Fri, 27 Nov 2026"
+  },
+  {
+   "score": 8,
+   "category": "zam",
+   "title": "Tungsten Karbür Takımlarda Kalıcı Fiyat Artışı",
+   "summary": "Avrupa APT benchmark fiyatları, Şubat 2025'e kıyasla Kasım 2026 itibarıyla hala %646 daha yüksek seviyelerde seyrediyor.",
+   "why": "Takım maliyetlerindeki bu dramatik artış, bütçe planlamanızda karbür uç ve freze kalemleri için ciddi bir sapmaya işaret ediyor; alternatif marka veya kalite arayışına girmeniz gerekebilir.",
+   "url": "https://www.facebook.com/densonfarrier/posts/just-wanted-to-give-a-quick-explanation-as-to-why-were-seeing-such-substantial-p/10245775518183669",
+   "source_title": "Nick Denson on Facebook: \"Just wanted to give a quick explanation as to why we’re seeing such substantial price increases on t…\"",
+   "date": "Fri, 27 Nov 2026"
+  },
+  {
+   "score": 7,
+   "category": "zam",
+   "title": "Tungsten İhracat Kontrolleri ve Fiyat Volatilitesi",
+   "summary": "Çin'in Şubat 2025'te başlattığı ihracat lisansları ve kısıtlamalar, APT fiyatlarını 2026'nın ilk yarısında 3.000 USD/mtu seviyelerine taşıdı.",
+   "why": "Tungsten fiyatlarındaki bu yapısal değişim, karbür takım üreticilerinin fiyat listelerine doğrudan yansımaktadır; uzun vadeli alım sözleşmelerinizi bu volatiliteye göre revize edin.",
+   "url": "https://finance.yahoo.com/energy/articles/washington-buying-way-chinas-tungsten-230000164.html",
+   "source_title": "Washington Is Buying Its Way Out of China's Tungsten Grip",
+   "date": "Tue, 24 Nov 2026"
+  },
+  {
+   "score": 7,
+   "category": "teknoloji",
+   "title": "Tungaloy'dan Inconel 718 İşleme Çözümü",
+   "summary": "Tungaloy, AH8015 kaplamalı karbür kalitesini, Inconel 718 gibi zorlu nikel alaşımlarının işlenmesinde değişken kesme derinlikleri için optimize etti.",
+   "why": "Havacılık motor parçaları (kompresör kasası vb.) üretiminde Inconel 718 işleme verimliliğinizi artırmak için bu yeni geometri ve kaliteyi test edebilirsiniz.",
+   "url": "https://tungaloy.com/whats-new/high-pressure-compressor-case-machining",
+   "source_title": "From Forging to Flight: Machining the High-Pressure Compressor Case - Tungaloy Corporation",
+   "date": "Thu, 26 Nov 2026"
+  },
+  {
+   "score": 6,
+   "category": "talep",
+   "title": "Boeing Üretim Hızı ve Tedarik Zinciri",
+   "summary": "Boeing, 737 ve 787 üretim oranlarını artırmayı hedeflerken, Spirit AeroSystems entegrasyonu ile tedarik zinciri kontrolünü sıkılaştırıyor.",
+   "why": "Boeing'in üretim rampası, havacılık sektöründeki kesici takım talebinin artacağını gösterir; kritik takımlarda teslimat sürelerinin uzayabileceğini öngörerek siparişlerinizi öne çekin.",
+   "url": "https://tickeron.com/blogs/boeing-ba-production-ramp-and-certification-milestones-take-center-stage-49830",
+   "source_title": "Boeing (BA): Production Ramp and Certification Milestones Take Center Stage",
+   "date": "Mon, 30 Nov 2026"
+  },
+  {
+   "score": 6,
+   "category": "talep",
+   "title": "Airbus ve Boeing'de Motor Parçası Darboğazı",
+   "summary": "Airbus CEO'su Guillaume Faury, A320 ailesi için motor parçalarının tedarik zincirindeki en büyük darboğaz olduğunu belirtti.",
+   "why": "Motor parçaları genellikle Inconel ve titanyum gibi zor işlenen malzemelerden üretilir; bu darboğaz, ilgili parçaların imalatında kullanılan özel kesici takımlara olan talebi ve baskıyı artıracaktır.",
+   "url": "https://leehamnews.com/2026/11/30/open-comments-thread-week-of-november-30-2026",
+   "source_title": "Open Comments Thread: Week of November 30, 2026 - Leeham News",
+   "date": "Mon, 30 Nov 2026"
+  }
+ ]
+}

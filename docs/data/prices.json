@@ -174,6 +174,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-01",
+   "value": 55.4438,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "USD/TRY": [
@@ -351,6 +358,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-01",
+   "value": 50.833,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "tungsten": [
@@ -419,10 +433,10 @@
   },
   {
    "date": "2026-11-27",
-   "value": 968.5,
+   "value": 350,
    "unit": "USD/mtu",
-   "source": "https://www.facebook.com/DiscoveryAlert/posts/western-tungsten-buyers-now-pay-far-more-than-chinese-buyers-and-the-gap-is-wide/1150418124190108",
-   "note": "Avrupa APT fiyat aralığının (950-987) ortalaması alınmıştır."
+   "source": "https://ruixintungstencarbide.com/tungsten-apt-price-impact-carbide-procurement-contracts",
+   "note": "320-380 USD/mtu aralığının ortalaması alınmıştır."
   }
  ],
  "cobalt": [
@@ -488,6 +502,13 @@
    "unit": "USD/ton",
    "source": "https://metalradar.com/price/cobalt/lme/cash/bid",
    "note": "LME Cobalt Cash (Bid) fiyatı."
+  },
+  {
+   "date": "2026-11-25",
+   "value": 38540,
+   "unit": "USD/ton",
+   "source": "https://tradingeconomics.com/commodity/cobalt",
+   "note": "25 Kasım 2026 tarihli güncel piyasa fiyatı."
   },
   {
    "date": "2026-11-27",
