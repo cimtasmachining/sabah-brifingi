@@ -181,6 +181,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-02",
+   "value": 55.2163,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "USD/TRY": [
@@ -365,6 +372,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-02",
+   "value": 50.862,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "tungsten": [
@@ -430,6 +444,13 @@
    "unit": "USD/mtu",
    "source": "https://resourcesrisingstars.com.au/no-woolly-thinking-for-mammoth-as-it-makes-big-play-for-pilbara-tungsten",
    "note": "Canaccord Genuity tarafından belirtilen güncel spot fiyat."
+  },
+  {
+   "date": "2026-11-20",
+   "value": 2750,
+   "unit": "USD/mtu",
+   "source": "https://www.fastmarkets.com/insights/tungsten-futures-contract-an-insurance-policy-amid-high-market-volatility-panelists-ifa-2026",
+   "note": "Fastmarkets tarafından 20 Kasım'da açıklanan haftalık fiyat aralığının (2600-2900) ortalamasıdır."
   },
   {
    "date": "2026-11-27",
@@ -509,6 +530,13 @@
    "unit": "USD/ton",
    "source": "https://tradingeconomics.com/commodity/cobalt",
    "note": "25 Kasım 2026 tarihli güncel piyasa fiyatı."
+  },
+  {
+   "date": "2026-11-26",
+   "value": 43855,
+   "unit": "USD/ton",
+   "source": "https://www.northernminer.com/news/cobalt-jumps-33-ahead-of-congo-export-ban/1003898316",
+   "note": "LME vadeli işlem fiyatı."
   },
   {
    "date": "2026-11-27",
