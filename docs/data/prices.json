@@ -188,6 +188,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-03",
+   "value": 55.0911,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "USD/TRY": [
@@ -379,6 +386,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-03",
+   "value": 50.883,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "tungsten": [
@@ -458,6 +472,13 @@
    "unit": "USD/mtu",
    "source": "https://ruixintungstencarbide.com/tungsten-apt-price-impact-carbide-procurement-contracts",
    "note": "320-380 USD/mtu aralığının ortalaması alınmıştır."
+  },
+  {
+   "date": "2026-11-30",
+   "value": 903,
+   "unit": "USD/mtu",
+   "source": "https://www.yatechmaterials.com/tungsten-price",
+   "note": "Çin APT fiyatı, 30 Kasım tarihli güncel veri."
   }
  ],
  "cobalt": [
@@ -544,6 +565,13 @@
    "unit": "USD/ton",
    "source": "https://www.ecofinagency.com/news-industry/2711-61228-cobalt-prices-jump-32-in-a-week-ahead-of-indefinite-drc-export-ban",
    "note": "27 Kasım 2026 tarihli 3 aylık vadeli işlem fiyatı."
+  },
+  {
+   "date": "2026-12-02",
+   "value": 46575,
+   "unit": "USD/ton",
+   "source": "https://tradingeconomics.com/commodity/cobalt",
+   "note": "LME kobalt metal fiyatı, 2 Aralık tarihli güncel veri."
   }
  ]
 }
