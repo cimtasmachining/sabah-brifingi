@@ -202,6 +202,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-08",
+   "value": 55.3539,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "USD/TRY": [
@@ -407,6 +414,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-08",
+   "value": 51.036,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "tungsten": [
@@ -593,6 +607,13 @@
    "unit": "USD/ton",
    "source": "https://tradingeconomics.com/commodity/cobalt",
    "note": "LME kobalt metal fiyatı, 2 Aralık tarihli güncel veri."
+  },
+  {
+   "date": "2026-12-04",
+   "value": 49585,
+   "unit": "USD/ton",
+   "source": "https://tradingeconomics.com/commodity/cobalt",
+   "note": "Kobalt metal fiyatı 4 Aralık 2026 tarihli veriye göre 49.585 USD/ton seviyesindedir."
   }
  ]
 }
