@@ -216,6 +216,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-10",
+   "value": 55.4666,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "USD/TRY": [
@@ -435,6 +442,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-10",
+   "value": 51.098,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "tungsten": [
@@ -634,7 +648,7 @@
    "value": 49585,
    "unit": "USD/ton",
    "source": "https://tradingeconomics.com/commodity/cobalt",
-   "note": "7 Aralık 2026 tarihli kobalt metal fiyatı."
+   "note": "7 Aralık 2026 tarihli Trading Economics verisi."
   }
  ]
 }
