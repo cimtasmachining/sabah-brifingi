@@ -223,6 +223,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-11",
+   "value": 55.4064,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "USD/TRY": [
@@ -449,6 +456,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-11",
+   "value": 51.207,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "tungsten": [
@@ -542,6 +556,13 @@
    "unit": "Per Kg",
    "source": "https://meltvalue.com/tungsten-price",
    "note": "Canlı tungsten metal fiyatı (Kg başı USD)"
+  },
+  {
+   "date": "2026-12-11",
+   "value": 2600,
+   "unit": "USD/mtu",
+   "source": "https://www.ctia.com.cn/en/news/54568.html",
+   "note": "Avrupa APT fiyatı (aralığın alt sınırı)"
   }
  ],
  "cobalt": [
@@ -648,7 +669,7 @@
    "value": 49585,
    "unit": "USD/ton",
    "source": "https://tradingeconomics.com/commodity/cobalt",
-   "note": "7 Aralık 2026 tarihli Trading Economics verisi."
+   "note": "Kobalt metal fiyatı"
   }
  ]
 }
