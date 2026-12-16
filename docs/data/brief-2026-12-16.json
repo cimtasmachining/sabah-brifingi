@@ -1,46 +1,56 @@
 {
  "date": "2026-12-16",
- "generated": "2026-12-16 03:25",
+ "generated": "2026-12-16 18:25",
  "items": [
   {
    "score": 9,
    "category": "hammadde",
-   "title": "Tungsten Piyasasında 2027 Beklentileri ve Fiyat Dalgalanmaları",
-   "summary": "Çin'in ihracat kısıtlamaları ve arz kısıtları nedeniyle tungsten APT fiyatları 2025'teki 820-860$ seviyelerinden 2026 sonunda 2.350-2.750$ seviyelerine yükseldi.",
-   "why": "Karbür takımların ana hammaddesi olan tungsten fiyatlarındaki bu sert artış, doğrudan takım maliyetlerine ve zam duyurularına yansıyacaktır; stok yönetimi gözden geçirilmelidir.",
-   "url": "https://www.fastmarkets.com/insights/tungsten-markets-navigate-challenging-times-as-2026-ends-headwinds-tailwinds-on-the-horizon-2027-preview",
-   "source_title": "Tungsten markets navigate challenging times as 2026 ends; headwinds, tailwinds on the horizon: 2027 preview - Fastmarkets",
-   "date": "Fri, 11 Dec 2026"
+   "title": "G7 Ülkelerinden Tungsten ve Galyum İçin Çin Bağımlılığını Azaltma Hedefi",
+   "summary": "G7 ülkeleri 2035 yılına kadar Çin'e olan kritik hammadde bağımlılığını azaltmayı hedeflerken, Rotterdam APT fiyatları 2026 yılı içinde 1.025 USD'den 3.000 USD seviyelerine kadar yükseldi.",
+   "why": "Tungsten fiyatlarındaki bu aşırı oynaklık, karbür takım maliyetlerine doğrudan zam olarak yansıyacaktır; stok yönetimi ve tedarikçi sözleşmelerini gözden geçirmelisiniz.",
+   "url": "https://theoregongroup.com/latest-news/g7-sets-2035-targets-cut-gallium-tungsten-reliance-one-outside-supplier",
+   "source_title": "G7+ sets 2035 targets to cut gallium and tungsten reliance on China - The Oregon Group",
+   "date": "Thu, 10 Dec 2026"
   },
   {
    "score": 8,
-   "category": "teknoloji",
-   "title": "Tungaloy'dan Yeni Çok Fonksiyonlu Frezeleme Başlıkları",
-   "summary": "Tungaloy, alüminyum ve Inconel 718 gibi zorlu havacılık malzemeleri için optimize edilmiş, delik büyütme ve kanal açma yetenekli yeni çok fonksiyonlu frezeleme başlıklarını duyurdu.",
-   "why": "Havacılık parçalarında operasyon süresini kısaltabilecek yeni geometri ve kalite lansmanı, verimlilik artışı için doğrudan değerlendirilmelidir.",
-   "url": "https://tungaloy.com/wpdata/wp-content/uploads/381.pdf",
-   "source_title": "Expansion of multi-functional head, T-slot and chamfering head",
-   "date": "Sun, 13 Dec 2026"
+   "category": "tedarik",
+   "title": "Çin'in Tungsten İhracat Kısıtlamaları ve Arz Darboğazı",
+   "summary": "Çin'in 2025'te başlattığı ihracat lisanslama ve kota uygulamaları sonucu APT ihracatı 2026 başında durma noktasına geldi ve Çin net ithalatçı konumuna geçti.",
+   "why": "Karbür bazlı kesici takımların ana hammaddesi olan tungstenin arz güvenliği risk altında; alternatif kaynak arayışına girmeli ve uzun vadeli tedarik anlaşmaları yapmalısınız.",
+   "url": "https://meltvalue.com/tungsten-production-by-country",
+   "source_title": "Tungsten Production by Country (2025): USGS Ranking and Reserves",
+   "date": "Sat, 12 Dec 2026"
   },
   {
    "score": 7,
-   "category": "talep",
-   "title": "Airbus ve Boeing Üretim Hedefleri ve Tedarik Zinciri Durumu",
-   "summary": "Airbus 2026 yılı için 870 uçak teslimatı hedeflerken, Boeing kalite sorunları ve tedarik zinciri kısıtlarıyla mücadele ederek 2027'ye giriyor.",
-   "why": "Havacılık sektöründeki üretim hızı sinyalleri, kesici takım tüketim miktarını ve tedarik sürelerini doğrudan etkileyen en önemli talep göstergesidir.",
-   "url": "https://www.instagram.com/p/Dg0_F9ajjyw",
-   "source_title": "The Aviation Hub on Instagram: \"Airbus and Boeing are heading into 2027 with contrasting fortunes after a year of record targets, su…\"",
+   "category": "hammadde",
+   "title": "Çin Piyasasında Tungsten Fiyatları Stabil Seyrediyor",
+   "summary": "14 Aralık 2026 itibarıyla Çin'de tungsten konsantresi 340.000-380.000 RMB, APT ise 540.000-580.000 RMB/ton aralığında stabil seyrediyor.",
+   "why": "Hammadde fiyatlarındaki bu stabilizasyon, kısa vadede karbür takım fiyatlarında ani bir artış beklenmediğini gösterir, ancak yüksek seviyeler korunmaktadır.",
+   "url": "https://www.ctia.com.cn/en/news/54579.html",
+   "source_title": "Prices for Tungsten Concentrate and APT Remain Stable - December 14, 2026China Tungsten Industry News Center",
+   "date": "Mon, 14 Dec 2026"
+  },
+  {
+   "score": 7,
+   "category": "sektor",
+   "title": "Havacılık Sektöründe 2027 Büyüme Beklentisi ve Tedarik Zinciri Riskleri",
+   "summary": "Airbus ve Boeing'in 2027 üretim artış planları havacılıkta büyümeyi desteklerken, tedarik zincirinin bu hıza yetişip yetişemeyeceği belirsizliğini koruyor.",
+   "why": "Üretim hızındaki artış, kesici takım tüketimini doğrudan artıracaktır; tedarikçilerinizle kapasite planlaması yaparak olası teslimat gecikmelerine karşı önlem almalısınız.",
+   "url": "https://x.com/AINonline/status/2131828683870527685",
+   "source_title": "Aviation International News on X: \"Most signs point to continued growth from the global aerospace industry in 2027, but it is unclear w…\"",
    "date": "Sat, 12 Dec 2026"
   },
   {
    "score": 6,
-   "category": "hammadde",
-   "title": "Karbür Hurda Fiyatlarında Güncel Durum",
-   "summary": "Aralık 2026 itibarıyla karbür hurda fiyatları pound başına 17,50$ ile 23,75$ arasında seyrediyor.",
-   "why": "Kullanılmış karbür takımların geri dönüşümü, artan hammadde maliyetlerini dengelemek için önemli bir maliyet yönetimi aracıdır.",
-   "url": "https://meltvalue.com/carbide-scrap-price",
-   "source_title": "Carbide Scrap Price: $17.50 to $23.75 a Pound (December 2026)",
-   "date": "Sun, 13 Dec 2026"
+   "category": "teknoloji",
+   "title": "Kennametal ile Yüksek Mukavemetli Çelik İşleme Webinarı",
+   "summary": "Kennametal uzmanları, havacılık sektöründe kullanılan yüksek sıcaklık alaşımları ve çeliklerin işlenmesinde soğutma stratejileri üzerine teknik bir webinar düzenledi.",
+   "why": "İşlediğiniz Inconel ve paslanmaz çelik gibi zorlu malzemelerde takım ömrünü uzatmak ve verimliliği artırmak için bu teknik yaklaşımları incelemelisiniz.",
+   "url": "https://www.facebook.com/AMDMagazine/videos/machining-high-strength-and-fragmenting-steels-webinar-with-kennametal-coolant-o/2378240793008464",
+   "source_title": "Aerospace Manufacturing and Design Magazine on Facebook: \"Machining High Strength and Fragmenting Steels webinar with Kennametal. Coolant or air blast? Listen…\"",
+   "date": "Thu, 10 Dec 2026"
   }
  ]
 }

@@ -244,6 +244,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-16",
+   "value": 54.8929,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "USD/TRY": [
@@ -491,6 +498,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-16",
+   "value": 51.283,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "tungsten": [
@@ -584,6 +598,13 @@
    "unit": "USD/mtu",
    "source": "https://theoregongroup.com/latest-news/g7-sets-2035-targets-cut-gallium-tungsten-reliance-one-outside-supplier",
    "note": "Rotterdam teslimli APT fiyatı, 3 Aralık tarihli teklif aralığının ortalaması."
+  },
+  {
+   "date": "2026-12-10",
+   "value": 2900,
+   "unit": "USD/mtu",
+   "source": "https://www.metal.com/tungsten/202511260001",
+   "note": "Rotterdam APT fiyatı 2.800-3.000 USD/mtu aralığında, merkez 2.900 USD/mtu."
   },
   {
    "date": "2026-12-11",
