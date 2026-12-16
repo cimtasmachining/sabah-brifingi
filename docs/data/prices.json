@@ -237,6 +237,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-15",
+   "value": 55.0071,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "USD/TRY": [
@@ -477,6 +484,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-15",
+   "value": 51.25,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "tungsten": [
@@ -576,7 +590,7 @@
    "value": 2600,
    "unit": "USD/mtu",
    "source": "https://www.ctia.com.cn/en/news/54568.html",
-   "note": "Avrupa APT fiyatı (aralığın alt sınırı)"
+   "note": "Avrupa APT fiyat aralığının alt sınırı."
   }
  ],
  "cobalt": [
