@@ -600,6 +600,13 @@
    "note": "Rotterdam teslimli APT fiyatı, 3 Aralık tarihli teklif aralığının ortalaması."
   },
   {
+   "date": "2026-12-09",
+   "value": 2550,
+   "unit": "USD/mtu",
+   "source": "https://www.fastmarkets.com/insights/tungsten-markets-navigate-challenging-times-as-2026-ends-headwinds-tailwinds-on-the-horizon-2027-preview",
+   "note": "Çin FOB çıkışlı APT fiyat aralığının (2350-2750) ortalaması alınmıştır."
+  },
+  {
    "date": "2026-12-10",
    "value": 2900,
    "unit": "USD/mtu",
