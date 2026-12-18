@@ -251,6 +251,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-17",
+   "value": 54.9552,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "USD/TRY": [
@@ -505,6 +512,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-17",
+   "value": 51.307,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "tungsten": [
@@ -604,7 +618,7 @@
    "value": 2550,
    "unit": "USD/mtu",
    "source": "https://www.fastmarkets.com/insights/tungsten-markets-navigate-challenging-times-as-2026-ends-headwinds-tailwinds-on-the-horizon-2027-preview",
-   "note": "Çin FOB çıkışlı APT fiyat aralığının (2350-2750) ortalaması alınmıştır."
+   "note": "Çin FOB ana limanlar için 2350-2750 USD/mtu aralığının ortalaması."
   },
   {
    "date": "2026-12-10",
