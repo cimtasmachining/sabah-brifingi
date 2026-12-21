@@ -258,6 +258,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-18",
+   "value": 55.0372,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "USD/TRY": [
@@ -519,6 +526,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-18",
+   "value": 51.417,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "tungsten": [
@@ -633,6 +647,13 @@
    "unit": "USD/mtu",
    "source": "https://www.ctia.com.cn/en/news/54568.html",
    "note": "Avrupa APT fiyat aralığının alt sınırı."
+  },
+  {
+   "date": "2026-12-17",
+   "value": 2900,
+   "unit": "USD/mtu",
+   "source": "https://tungstenscrapprice.com/apt-price",
+   "note": "Rotterdam APT fiyat aralığının (2800-3000) ortalaması alınmıştır."
   }
  ],
  "cobalt": [
@@ -747,6 +768,13 @@
    "unit": "USD/ton",
    "source": "https://kalkine.co.uk/news/general-news/how-congos-second-cobalt-export-halt-lifted-prices-48-to-49585",
    "note": "9 Aralık itibarıyla LME kapanış ve piyasa fiyatı."
+  },
+  {
+   "date": "2026-12-17",
+   "value": 49585,
+   "unit": "USD/ton",
+   "source": "https://tradingeconomics.com/commodity/cobalt",
+   "note": "Trading Economics verilerine göre 17 Aralık 2026 tarihli metal fiyatı."
   }
  ]
 }
