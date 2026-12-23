@@ -272,6 +272,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "value": 55.0132,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "USD/TRY": [
@@ -547,6 +554,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "value": 51.462,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "tungsten": [
@@ -789,6 +803,13 @@
    "unit": "USD/ton",
    "source": "https://tradingeconomics.com/commodity/cobalt",
    "note": "17 Aralık 2026 tarihli güncel piyasa işlem fiyatı."
+  },
+  {
+   "date": "2026-12-18",
+   "value": 49585,
+   "unit": "USD/ton",
+   "source": "https://www.sec.gov/Archives/edgar/data/1798562/000110465926139440/tm2632447d1_ex99-1.htm",
+   "note": "LME nakit fiyatı."
   }
  ]
 }
