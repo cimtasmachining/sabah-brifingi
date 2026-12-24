@@ -279,6 +279,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-23",
+   "value": 54.9524,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "USD/TRY": [
@@ -561,6 +568,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-23",
+   "value": 51.463,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "tungsten": [
@@ -682,6 +696,13 @@
    "unit": "USD/mtu",
    "source": "https://tungstenscrapprice.com/apt-price",
    "note": "Rotterdam APT fiyat aralığının (2800-3000) ortalaması alınmıştır."
+  },
+  {
+   "date": "2026-12-21",
+   "value": 2600,
+   "unit": "USD/mtu",
+   "source": "https://news.chinatungsten.com/en/tungsten-news.html",
+   "note": "Avrupa APT fiyatı (aralık alt sınırı)"
   }
  ],
  "cobalt": [
@@ -810,6 +831,13 @@
    "unit": "USD/ton",
    "source": "https://www.sec.gov/Archives/edgar/data/1798562/000110465926139440/tm2632447d1_ex99-1.htm",
    "note": "LME nakit fiyatı."
+  },
+  {
+   "date": "2026-12-21",
+   "value": 49585,
+   "unit": "USD/ton",
+   "source": "https://www.linkedin.com/pulse/december-21-2026-market-movement-core-pce-final-q3-gdp-de-ruiter-0rf9c",
+   "note": "Kobalt metal fiyatı"
   }
  ]
 }
