@@ -286,6 +286,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-24",
+   "value": 55.1905,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "USD/TRY": [
@@ -575,6 +582,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-24",
+   "value": 51.604,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "tungsten": [
@@ -696,6 +710,13 @@
    "unit": "USD/mtu",
    "source": "https://tungstenscrapprice.com/apt-price",
    "note": "Rotterdam APT fiyat aralığının (2800-3000) ortalaması alınmıştır."
+  },
+  {
+   "date": "2026-12-20",
+   "value": 2600,
+   "unit": "USD/mtu",
+   "source": "https://www.octagonai.co/markets/commodities/fastmarkets-tungsten-apt-price-on-february-26-2027",
+   "note": "Avrupa APT spot fiyat aralığının alt sınırı."
   },
   {
    "date": "2026-12-21",
@@ -837,7 +858,7 @@
    "value": 49585,
    "unit": "USD/ton",
    "source": "https://www.linkedin.com/pulse/december-21-2026-market-movement-core-pce-final-q3-gdp-de-ruiter-0rf9c",
-   "note": "Kobalt metal fiyatı"
+   "note": "Güncel piyasa verisi."
   }
  ]
 }
