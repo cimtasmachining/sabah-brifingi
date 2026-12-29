@@ -293,6 +293,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-28",
+   "value": 55.1446,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "USD/TRY": [
@@ -589,6 +596,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-28",
+   "value": 51.648,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "tungsten": [
@@ -726,6 +740,13 @@
    "note": "Avrupa APT fiyatı (aralık alt sınırı)"
   },
   {
+   "date": "2026-12-24",
+   "value": 2765,
+   "unit": "USD/mtu",
+   "source": "https://news.chinatungsten.com/en/tungsten-news.html",
+   "note": "Avrupa APT fiyatı (2600-2930 aralığının ortalaması)"
+  },
+  {
    "date": "2026-12-25",
    "value": 2600,
    "unit": "USD/mtu",
@@ -845,6 +866,13 @@
    "unit": "USD/ton",
    "source": "https://kalkine.co.uk/news/general-news/how-congos-second-cobalt-export-halt-lifted-prices-48-to-49585",
    "note": "9 Aralık itibarıyla LME kapanış ve piyasa fiyatı."
+  },
+  {
+   "date": "2026-12-14",
+   "value": 49585,
+   "unit": "USD/ton",
+   "source": "https://www.strategicrevenueinsights.com/blogs/why-did-congo-stop-cobalt-exports",
+   "note": "LME 3 aylık kobalt fiyatı"
   },
   {
    "date": "2026-12-17",
