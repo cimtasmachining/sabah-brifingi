@@ -307,6 +307,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-30",
+   "value": 54.7889,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "USD/TRY": [
@@ -617,6 +624,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-30",
+   "value": 51.702,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "tungsten": [
@@ -766,6 +780,13 @@
    "unit": "USD/mtu",
    "source": "https://news.chinatungsten.com/en/tungsten-news.html",
    "note": "Avrupa APT fiyat aralığının alt sınırı."
+  },
+  {
+   "date": "2026-12-29",
+   "value": 2765,
+   "unit": "USD/mtu",
+   "source": "http://news.chinatungsten.com/en/tungsten-news/tungsten-product-news.html",
+   "note": "Avrupa APT fiyatı (2600-2930 aralığının ortalaması)"
   }
  ],
  "cobalt": [
@@ -915,6 +936,13 @@
    "unit": "USD/ton",
    "source": "https://tradingeconomics.com/commodity/cobalt",
    "note": "LME bazlı kobalt metal fiyatı"
+  },
+  {
+   "date": "2026-12-28",
+   "value": 49165,
+   "unit": "USD/ton",
+   "source": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026/card/cuba-holds-big-reserves-of-cobalt-for-ev-batteries-E847scqsjoxhdp8fYY3x",
+   "note": "LME kapanış fiyatı"
   }
  ]
 }
