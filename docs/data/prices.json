@@ -314,6 +314,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-31",
+   "value": 54.8701,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "USD/TRY": [
@@ -631,6 +638,13 @@
    "unit": "TRY",
    "source": "https://www.frankfurter.app",
    "note": ""
+  },
+  {
+   "date": "2026-12-31",
+   "value": 51.838,
+   "unit": "TRY",
+   "source": "https://www.frankfurter.app",
+   "note": ""
   }
  ],
  "tungsten": [
@@ -722,8 +736,8 @@
    "date": "2026-12-03",
    "value": 2900,
    "unit": "USD/mtu",
-   "source": "https://theoregongroup.com/latest-news/g7-sets-2035-targets-cut-gallium-tungsten-reliance-one-outside-supplier",
-   "note": "Rotterdam teslimli APT fiyatı, 3 Aralık tarihli teklif aralığının ortalaması."
+   "source": "https://news.metal.com/newscontent/3WJ5NXPH3ECS7A572B753DQV4P4DSJHFAAMZWDY-smm-2026-tungsten-from-record-highs-to-a-sharp-correction-in-china-will-europe-apt-premium-narrow-in-2027",
+   "note": "Avrupa APT fiyatı, 3 Aralık 2026 tarihli veridir."
   },
   {
    "date": "2026-12-09",
@@ -942,7 +956,7 @@
    "value": 49165,
    "unit": "USD/ton",
    "source": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026/card/cuba-holds-big-reserves-of-cobalt-for-ev-batteries-E847scqsjoxhdp8fYY3x",
-   "note": "LME kapanış fiyatı"
+   "note": "Londra Metal Borsası (LME) kapanış fiyatı."
   }
  ]
 }
